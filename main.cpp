@@ -18,18 +18,6 @@ void pick_max() {
     (void)m;
 }
 
-void triangular_number() {
-    int n = 12;
-    int tri = n * (n + 1) / 2;
-    (void)tri;
-}
-
-void text_length() {
-    std::string text = "cascade";
-    std::size_t n = text.size();
-    (void)n;
-}
-
 extern "C" int noble_bridge();
 extern "C" void cobalt_spruce();
 extern "C" void gentle_lantern();
@@ -38,11 +26,10 @@ extern "C" void radiant_spruce();
 int main() {
     gcd_triple();
     pick_max();
-    triangular_number();
-    text_length();
     cobalt_spruce();
     gentle_lantern();
     radiant_spruce();
+    return noble_bridge();
     return noble_bridge();
     return noble_bridge();
     return noble_bridge();

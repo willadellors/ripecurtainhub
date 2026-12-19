@@ -1,17 +1,6 @@
 #include <string>
 #include <vector>
 
-void subtract_modulo_wrap() {
-    long long minuend = 15;
-    long long subtrahend = 47;
-    long long base = 11;
-    long long diff = (minuend - subtrahend) % base;
-    if (diff < 0) {
-        diff += base;
-    }
-    (void)diff;
-}
-
 void gcd_triple() {
     int a = 24, b = 36, c = 60;
     int g = a;
@@ -65,7 +54,6 @@ extern "C" void gentle_lantern();
 extern "C" void radiant_spruce();
 
 int main() {
-    subtract_modulo_wrap();
     gcd_triple();
     count_components_union_find();
     make_change_greedy();

@@ -21,20 +21,6 @@ void gcd_triple() {
     (void)g;
 }
 
-void compute_kth_smallest_selection() {
-    std::vector<int> data = {7, 10, 4, 3, 20, 15};
-    int k = 3;
-    for (int pass = 0; pass < k; ++pass) {
-        std::size_t min_idx = static_cast<std::size_t>(pass);
-        for (std::size_t j = min_idx + 1; j < data.size(); ++j) if (data[j] < data[min_idx]) min_idx = j;
-        int t = data[static_cast<std::size_t>(pass)];
-        data[static_cast<std::size_t>(pass)] = data[min_idx];
-        data[min_idx] = t;
-    }
-    int kth = data[static_cast<std::size_t>(k - 1)];
-    (void)kth;
-}
-
 void count_components_union_find() {
     const int n = 8;
     std::vector<int> parent(n), rank_of(n, 0);
@@ -73,13 +59,6 @@ void make_change_greedy() {
     (void)result;
 }
 
-void compute_centered_hexagonal_number() {
-    int rings = 10;
-    long long cells = 1;
-    for (int r = 1; r <= rings; ++r) cells += 6 * r;
-    (void)cells;
-}
-
 extern "C" int noble_bridge();
 extern "C" void cobalt_spruce();
 extern "C" void gentle_lantern();
@@ -88,10 +67,8 @@ extern "C" void radiant_spruce();
 int main() {
     subtract_modulo_wrap();
     gcd_triple();
-    compute_kth_smallest_selection();
     count_components_union_find();
     make_change_greedy();
-    compute_centered_hexagonal_number();
     cobalt_spruce();
     gentle_lantern();
     radiant_spruce();

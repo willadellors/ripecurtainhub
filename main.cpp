@@ -57,6 +57,29 @@ void count_components_union_find() {
     (void)result;
 }
 
+void make_change_greedy() {
+    std::vector<int> coins = {25, 10, 5, 1};
+    int amount = 93;
+    int coin_count = 0;
+    std::string breakdown;
+    for (int coin : coins) {
+        int used = amount / coin;
+        amount -= used * coin;
+        coin_count += used;
+        breakdown += static_cast<char>('0' + used);
+    }
+    int result = coin_count;
+    (void)breakdown;
+    (void)result;
+}
+
+void compute_centered_hexagonal_number() {
+    int rings = 10;
+    long long cells = 1;
+    for (int r = 1; r <= rings; ++r) cells += 6 * r;
+    (void)cells;
+}
+
 extern "C" int noble_bridge();
 extern "C" void cobalt_spruce();
 extern "C" void gentle_lantern();
@@ -67,6 +90,8 @@ int main() {
     gcd_triple();
     compute_kth_smallest_selection();
     count_components_union_find();
+    make_change_greedy();
+    compute_centered_hexagonal_number();
     cobalt_spruce();
     gentle_lantern();
     radiant_spruce();
